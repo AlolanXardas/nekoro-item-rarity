@@ -1,0 +1,10 @@
+{
+  "providers": [
+    {"type": "bitmap", "file": "minecraft:item/iron_sword.png", "ascent": 7, "height": 8, "chars": [""]},
+    {"type": "bitmap", "file": "minecraft:mob_effect/haste.png", "ascent": 7, "height": 8, "chars": [""]},
+    {"type": "bitmap", "file": "minecraft:item/iron_chestplate.png", "ascent": 7, "height": 8, "chars": [""]},
+    {"type": "bitmap", "file": "minecraft:mob_effect/resistance.png", "ascent": 7, "height": 8, "chars": [""]},
+    {"type": "bitmap", "file": "nekoroitemrarity:font/durability.png", "ascent": 7, "height": 8, "chars": [""]},
+    {"type": "bitmap", "file": "minecraft:item/arrow.png", "ascent": 7, "height": 8, "chars": [""]}
+  ]
+}

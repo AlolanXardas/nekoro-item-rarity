@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "nekoroitemrarity",
+  "version": "${version}",
+  "name": "Nekoro Item Rarity",
+  "description": "Rarity tiers on tools, weapons and armor, from Junk to Legendary, with random buffs and debuffs.",
+  "authors": [
+    "Alolan Xardas"
+  ],
+  "license": "MIT",
+  "icon": "assets/nekoroitemrarity/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.xardas.nekoroitemrarity.fabric.NekoroItemRarityFabric"
+    ],
+    "client": [
+      "dev.xardas.nekoroitemrarity.fabric.NekoroItemRarityFabricClient"
+    ]
+  },
+  "mixins": [
+    "nekoroitemrarity.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

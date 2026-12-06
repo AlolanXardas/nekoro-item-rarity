@@ -1,0 +1,16 @@
+{
+  "nekoroitemrarity.tier.junk": "Junk",
+  "nekoroitemrarity.tier.shoddy": "Shoddy",
+  "nekoroitemrarity.tier.damaged": "Damaged",
+  "nekoroitemrarity.tier.worn": "Worn",
+  "nekoroitemrarity.tier.common": "Common",
+  "nekoroitemrarity.tier.uncommon": "Uncommon",
+  "nekoroitemrarity.tier.rare": "Rare",
+  "nekoroitemrarity.tier.epic": "Epic",
+  "nekoroitemrarity.tier.legendary": "Legendary",
+  "nekoroitemrarity.stat.durability": "%s Durability",
+  "nekoroitemrarity.stat.arrow_damage": "%s Arrow Damage",
+  "nekoroitemrarity.shift_for_more": "Hold Shift for more",
+  "key.nekoroitemrarity.frames": "Rarity frames",
+  "key.categories.nekoroitemrarity": "Nekoro Item Rarity"
+}
